@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔥 WhatsApp Bug Dashboard (Full-Screen Claymorphism)</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <!-- *CLAYMORPHISM BACKGROUND* -->
+    <div class="bg-container">
+        <video autoplay loop muted id="bg-video">
+            <source src="assets/videos/background_loop.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!-- *LOGO + BANNER* -->
+    <div class="app-header">
+        <div class="logo">🔥 WhatsApp Bug Hub</div>
+        <div class="banner">
+            <img src="assets/images/banner_glow.png" alt="Exploit Demo">
+        </div>
+    </div>
+
+    <!-- *AUTHENTICATION SECTION* -->
+    <div class="auth-section" id="auth-section">
+        <div class="login-form">
+            <h2>🔒 Register</h2>
+            <input type="text" placeholder="Username" id="username">
+            <input type="password" placeholder="Password" id="password">
+            <button id="register-btn">Register</button>
+        </div>
+    </div>
+
+    <!-- *MAIN DASHBOARD (After Login)* -->
+    <div class="dashboard-section" id="dashboard-section" style="display: none;">
+        <div class="sidebar">
+            <nav>
+                <a href="#home" class="active">Home</a>
+                <a href="#bugs">Bugs</a>
+                <a href="#tools">Tools</a>
+                <a href="#account">Account</a>
+            </nav>
+        </div>
+        <div class="main-content">
+            <!-- *HOME (Video + Chat Exploit)* -->
+            <div id="home" class="dashboard-page">
+                <h1>📡 Exploit Dashboard</h1>
+                <div class="video-container">
+                    <video autoplay loop muted id="chat-video">
+                        <source src="assets/videos/chat_exploit.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="chat-exploit">
+                    <h3>💬 Live Exploit Chat</h3>
+                    <div class="chat-box" id="chat-box">
+                        <!-- *Dynamic Messages (Exploit Logs)* -->
+                        <p>🔥 *System: WhatsApp Security Bypass Initiated* (Low)</p>
+                        <p>💥 *Medium: Fake Message Encryption* (Brute-Force)</p>
+                    </div>
+                    <input type="text" placeholder="Send Exploit Command" id="exploit-input">
+                </div>
+            </div>
+
+            <!-- *BUG SYSTEM* -->
+            <div id="bugs" class="dashboard-page">
+                <h1>🐛 Bug Database</h1>
+                <div class="bug-grid">
+                    <div class="bug-card" data-level="low">
+                        <h3>🔄 Low (Safe)</h3>
+                        <p>Fake Profile Updates</p>
+                    </div>
+                    <div class="bug-card" data-level="medium">
+                        <h3>💣 Medium (Brute)</h3>
+                        <p>Message Encryption Bypass</p>
+                    </div>
+                    <div class="bug-card" data-level="hard">
+                        <h3>💀 Hard (Critical)</h3>
+                        <p>Full-Device Exploit</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- *TOOLS (Exploit Cheat Sheet)* -->
+            <div id="tools" class="dashboard-page">
+                <h1>🛠️ Exploit Tools</h1>
+                <div class="tool-list">
+                    <div class="tool-item">
+                        <h3>🔧 Fake Call Logs</h3>
+                        <p>Inject Fake Calls</p>
+                    </div>
+                    <div class="tool-item">
+                        <h3>📱 Remote Keylogger</h3>
+                        <p>Steal Passwords</p>
+                    </div>
+                    <div class="tool-item">
+                        <h3>🔐 Session Hijack</h3>
+                        <p>Take Over Accounts</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- *ACCOUNT (Profile + Settings)* -->
+            <div id="account" class="dashboard-page">
+                <h1>👤 Profile</h1>
+                <div class="account-section">
+  
